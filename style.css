@@ -1382,3 +1382,30 @@
         text-align: left;
     }
 }
+
+.project-thumb--golden {
+    background:
+        radial-gradient(circle at 18% 20%, rgba(178, 138, 61, 0.28), transparent 42%),
+        linear-gradient(145deg, #1d2328 0%, #2a3138 100%);
+}
+
+.project-thumb-golden-mark {
+    display: grid;
+    justify-items: center;
+    gap: 0.35rem;
+    color: #fcfaf6;
+    text-align: center;
+}
+
+.project-thumb-golden-mark span {
+    font: 700 1.35rem/1.1 var(--font-family);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.project-thumb-golden-mark small {
+    color: #b28a3d;
+    font: 600 0.72rem/1 var(--font-family-mono);
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}

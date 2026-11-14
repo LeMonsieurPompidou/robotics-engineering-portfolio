@@ -62,7 +62,8 @@ const PROJECT_SLUGS = Object.freeze({
     'ephemeral-vpn': { en: 'heres-vpn', fr: 'heres-vpn' },
     'muscu-app': { en: 'fitness-tracker', fr: 'suivi-musculation' },
     'econometrics-r': { en: 'econometrics', fr: 'econometrie' },
-    poppins: { en: 'sharing-boxes', fr: 'boites-partage' }
+    poppins: { en: 'sharing-boxes', fr: 'boites-partage' },
+    'golden-optic': { en: 'golden-optic', fr: 'golden-optic' }
 });
 
 const PROJECT_SLUG_ALIASES = Object.freeze({
@@ -199,7 +200,8 @@ const translations = {
                 'ephemeral-vpn': 'Designed and deployed a fully automated, multi-cloud (Scaleway/DigitalOcean) on-demand VPN gateway infrastructure using Terraform. Features an active Python/Kivy desktop GUI integration for instant session provisioning, secure key isolation, and automatic client QR-code extraction.',
                 'muscu-app': 'Designed a two-phase fitness platform spanning a public React/TypeScript design architecture and a private native Android tracker built with Python, Kivy, Buildozer, and SQLite for offline workout and nutrition management.',
                 'econometrics-r': 'Built a comprehensive predictive modeling and computational econometrics pipeline using RStudio to execute multivariate regressions, instrumental variable tracking, and rigorous statistical cross-validation on large-scale datasets.',
-                poppins: 'Designed a smart-sharing locker concept with validated user and market assumptions to address urban resource access and sustainability constraints.'
+                poppins: 'Designed a smart-sharing locker concept with validated user and market assumptions to address urban resource access and sustainability constraints.',
+                'golden-optic': 'Built and launched the French website and staff CMS for Golden Optic in Colombier. I added a login page so a collaborator can manage the website without me, and an administrator can manage the website and the collaborator accounts.'
             },
             reports: {
     thesis: {
@@ -295,6 +297,7 @@ const translations = {
             resources: 'Resources',
             report: 'View Full Report (PDF)',
             github: 'View Source Code',
+            website: 'Visit live site',
             recommendationLink: 'Open full recommendation (PDF)',
             previous: 'Previous Project',
             all: 'All Projects',
@@ -312,6 +315,7 @@ const translations = {
             recommendationLink: 'View Full Letter of Recommendation (PDF)',
             reportLink: 'View Full Report (PDF)',
             codeLink: 'View Source Code',
+            websiteLink: 'Visit live site',
             emptyResources: 'Additional resources can be shared upon request.'
         },
         footer: {
@@ -442,7 +446,8 @@ const translations = {
                 'ephemeral-vpn': 'Conception et dÃ©ploiement d\'une infrastructure de passerelle VPN Ã  la demande entiÃ¨rement automatisÃ©e et multi-cloud (Scaleway/DigitalOcean) avec Terraform. IntÃ¨gre une interface graphique Python/Kivy pour la configuration.',
                 'muscu-app': 'Conception d\'une plateforme fitness en deux phases comprenant une architecture publique en React/TypeScript et un tracker Android natif privÃ© dÃ©veloppÃ© avec Python, Kivy, Buildozer et SQLite.',
                 'econometrics-r': 'CrÃ©ation d\'un pipeline d\'Ã©conomÃ©trie computationnelle sous RStudio pour exÃ©cuter des rÃ©gressions multivariÃ©es, des analyses de variables instrumentales et des validations statistiques rigoureuses.',
-                poppins: 'Conception d\'un systÃ¨me de casiers partagÃ©s connectÃ©s avec validation des hypothÃ¨ses d\'usage et de marchÃ© pour rÃ©pondre aux contraintes de durabilitÃ© urbaine.'
+                poppins: 'Conception d\'un systÃ¨me de casiers partagÃ©s connectÃ©s avec validation des hypothÃ¨ses d\'usage et de marchÃ© pour rÃ©pondre aux contraintes de durabilitÃ© urbaine.',
+                'golden-optic': 'Conception et mise en ligne du site français et du CMS pour Golden Optic à Colombier. J\'ai ajouté une page de connexion : un collaborateur peut gérer le site sans moi, et un administrateur peut gérer le site ainsi que les comptes collaborateurs.'
             },
             reports: {
                 thesis: 'Cette recherche détaille un protocole expérimental multimodal combinant mesures cinématiques, signaux EMG et analyse computationnelle afin d\'évaluer l\'adaptation neuromusculaire induite par l\'assistance d\'un exosquelette de membre supérieur.',
@@ -458,7 +463,8 @@ const translations = {
                 'ephemeral-vpn': 'Le projet détaille une infrastructure VPN éphémère automatisée avec Terraform, génération dynamique de clés, provisioning multi-cloud et interface Python/Kivy pour gérer le cycle de vie des sessions.',
                 'muscu-app': 'Le projet présente une architecture applicative en deux phases, combinant un prototype React/TypeScript public et un tracker Android local construit avec Python, Kivy, Buildozer et SQLite.',
                 'econometrics-r': 'Le rapport détaille un pipeline d\'économétrie computationnelle sous RStudio, intégrant régressions multivariées, variables instrumentales, tests statistiques et validation de modèles prédictifs.',
-                poppins: 'Le projet présente la conception d\'un système de casiers partagés connectés, avec validation du marché, analyse des parties prenantes et conception d\'une expérience utilisateur orientée durabilité.'
+                poppins: 'Le projet présente la conception d\'un système de casiers partagés connectés, avec validation du marché, analyse des parties prenantes et conception d\'une expérience utilisateur orientée durabilité.',
+                'golden-optic': 'Le projet présente le site français de Golden Optic, avec une page de connexion : un collaborateur gère le site sans le développeur, et un administrateur gère le site ainsi que les comptes collaborateurs.'
             },
             cards: {
                 thesis: {
@@ -545,6 +551,13 @@ const translations = {
                     description: 'Conception d\'un système de casiers partagés connectés avec validation des hypothèses d\'usage et de marché pour répondre aux contraintes de durabilité urbaine.',
                     badge: 'Projet de Management EPFL',
                     tags: ['Gestion de l\'Innovation', 'Plan de Marché', 'Analyse Business', 'Design d\'Application']
+                },
+                'golden-optic': {
+                    title: 'Golden Optic : site web et CMS',
+                    description: 'Conception et mise en ligne du site français et du CMS pour Golden Optic à Colombier. J\'ai ajouté une page de connexion : un collaborateur peut gérer le site sans moi, et un administrateur peut gérer le site ainsi que les comptes collaborateurs.',
+                    collaboration: 'Site web et système de contenu commandés pour Golden Optic, un magasin d\'optique à Colombier, dans le canton de Neuchâtel.',
+                    badge: 'Site client',
+                    tags: ['Astro', 'React', 'Supabase', 'PostgreSQL', 'Tailwind CSS', 'Netlify']
                 }
             }
         },
@@ -579,6 +592,7 @@ const translations = {
             resources: 'Ressources',
             report: 'Voir le rapport complet (PDF)',
             github: 'Voir le code source',
+            website: 'Voir le site',
             recommendationLink: 'Ouvrir la recommandation complète (PDF)',
             previous: 'Projet précédent',
             all: 'Tous les projets',
@@ -596,6 +610,7 @@ const translations = {
             recommendationLink: 'Ouvrir la lettre de recommandation complète (PDF)',
             reportLink: 'Voir le rapport complet (PDF)',
             codeLink: 'Voir le code source',
+            websiteLink: 'Voir le site',
             emptyResources: 'Des ressources complémentaires peuvent être partagées sur demande.'
         },
         footer: {
@@ -872,6 +887,7 @@ Your goal is to pitch Sam's engineering expertise effectively to recruiters, eng
 • Vision-Based Drone Navigation (Crazyflie): Focus: Computer vision processing, cascaded PID loops, Webots simulation environments, autonomous gate navigation.
 • Autonomous Brick-Collector Robot: Focus: Autonomous path planning, LiDAR/Sensor fusion, object detection, and agile motion planning.
 • Gait Phase Detection: Focus: Electromyography (EMG) signals, PCA dimensionality reduction, OpenSim, and SCONE modeling.
+• Golden Optic (client website, live at goldenoptic.ch, Jul. 2026 - Oct. 2026): French website and staff CMS for an optical shop in Colombier. The source code is private. A login page lets a collaborator manage the website without Sam, and lets an administrator manage the website and the collaborator accounts. Stack: Astro, React, Supabase.
 
 === INTERACTION RULES ===
 1. Mapping Skills: When a visitor asks about a specific technical skill (e.g., Python, C++, MATLAB, Fusion 360, MuJoCo), immediately list it and link it directly to the corresponding project from the list above.
@@ -961,6 +977,16 @@ projectData['muscu-app'] = {
 
 projectData['econometrics-r'] = {
     report: `This data science and computational econometrics project focuses on the implementation of advanced statistical frameworks to analyze multi-variable datasets and isolate causal relationships under strict mathematical validation constraints. Developed entirely within RStudio, the analytical pipeline executes multivariate linear and non-linear regressions, controls for omitted variable bias (OVB) through fixed effects, and addresses endogeneity challenges using two-stage least squares (2SLS) with instrumental variables (IV) estimation. The framework incorporates robust standard error estimations, joint hypothesis testing via F-statistics, and Overidentifying Restriction (J-test) validation layers. This rigorous programmatic approach translates complex socio-economic and institutional data arrays into actionable predictive models, establishing a robust computational workflow for data validation and statistical forecasting.`
+};
+
+projectData['golden-optic'] = {
+    report: `Golden Optic is the public website and staff content system for an optical shop in Colombier, in the canton of Neuchâtel. The live site, goldenoptic.ch, is in French and has five pages: home, services, team, offers, and practical information. Visitors see the current published version of each page, including opening hours, contact details, the brand selection, and promotional material.
+
+I added a login page so the shop can manage the website without me. A collaborator can manage the website. An administrator can manage the website and can also manage the collaborator accounts. I built this application to replace the earlier static site.
+
+Public pages are rendered on the server with Astro. Staff edit in a same-origin React workspace that writes only allowlisted text fields and image references, so the layout, navigation, and scripts stay fixed. Each page, and the shared business record, keeps an immutable revision history, one draft, and one published release. A save checks the expected draft version, so two editors do not silently overwrite each other. Publishing one page does not publish the others.
+
+The production site runs as a server-rendered application on Netlify. Accounts, revisions, and private media are stored in PostgreSQL through Supabase, in eu-central-2 (Zurich). A publication is visible on the next request, without rebuilding the site. Uploaded photographs are checked, stripped of metadata, and normalized before they can appear. Drafts and unpublished media stay behind authentication.`
 };
 
 const projectDataFr = {
@@ -1061,6 +1087,15 @@ L'approche met l'accent sur une expérience simple, robuste et durable : un outi
 La chaîne d'analyse intègre également des erreurs standards robustes, des tests d'hypothèses conjoints, des diagnostics de suridentification et une validation croisée de modèles prédictifs. L'objectif est de transformer des données socio-économiques complexes en modèles interprétables, testables et exploitables.
 
 Ce cadre relie les méthodes économétriques classiques à une exécution computationnelle reproductible, avec une attention particulière portée à la qualité des hypothèses, à la robustesse statistique et à la lisibilité des résultats.`
+    },
+    'golden-optic': {
+        report: `Golden Optic est le site public et le système de contenu du personnel d'un magasin d'optique à Colombier, dans le canton de Neuchâtel. Le site en ligne, goldenoptic.ch, est en français et compte cinq pages : accueil, services, équipe, offres et informations pratiques. Les visiteurs voient la version publiée de chaque page, y compris les horaires, les coordonnées, la sélection de marques et les offres.
+
+J'ai ajouté une page de connexion pour que le magasin gère le site sans moi. Un collaborateur peut gérer le site. Un administrateur peut gérer le site et aussi gérer les comptes collaborateurs. J'ai livré cette application à la place de l'ancien site statique.
+
+Les pages publiques sont rendues côté serveur avec Astro. L'équipe édite dans un espace React de même origine, qui n'écrit que des champs de texte autorisés et des références d'images. La mise en page, la navigation et les scripts restent donc fixes. Chaque page, ainsi que la fiche partagée du commerce, conserve un historique de révisions immuables, un brouillon et une publication. L'enregistrement vérifie la version attendue du brouillon, afin que deux personnes ne s'écrasent pas silencieusement. Publier une page ne publie pas les autres.
+
+Le site de production tourne en rendu serveur sur Netlify. Les comptes, les révisions et les médias privés sont stockés dans PostgreSQL via Supabase, dans la région eu-central-2 (Zurich). Une publication est visible à la requête suivante, sans reconstruire le site. Les photographies déposées sont contrôlées, débarrassées de leurs métadonnées et normalisées avant de pouvoir apparaître. Les brouillons et les médias non publiés restent derrière l'authentification.`
     }
 };
 
@@ -1886,6 +1921,16 @@ function isLocalAssetUrl(assetUrl) {
     return /^(?:\.\/|\/)?assets\//i.test(value);
 }
 
+function getSafeExternalUrl(value) {
+    try {
+        const url = new URL(String(value || '').trim());
+        if (url.protocol !== 'https:' && url.protocol !== 'http:') return '';
+        return url.href;
+    } catch (error) {
+        return '';
+    }
+}
+
 function checkLocalAssetAvailability(assetUrl) {
     const value = String(assetUrl || '').trim();
     if (!value) return Promise.resolve(false);
@@ -2131,6 +2176,7 @@ function getProjectDetailModel(card) {
         heroImage: getProjectThumbnailUrl(card) || images[0] || '',
         pdf: String(card.dataset.pdf || '').trim(),
         github: String(card.dataset.github || '').trim(),
+        website: getSafeExternalUrl(card.dataset.website),
         recommendations
     };
 }
@@ -2170,6 +2216,9 @@ function renderProjectDetail(card) {
         }
         if (type === 'github' && project.github) {
             return `<a class="${className}" href="${escapeHtml(project.github)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label('github', 'View Source Code'))}</a>`;
+        }
+        if (type === 'website' && project.website) {
+            return `<a class="${className}" href="${escapeHtml(project.website)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label('website', 'Visit live site'))}</a>`;
         }
         return '';
     };
@@ -2212,8 +2261,9 @@ function renderProjectDetail(card) {
             </article>`;
     }).join('');
 
-    const primaryLinks = [renderResourceLink('pdf'), renderResourceLink('github')].filter(Boolean).join('');
+    const primaryLinks = [renderResourceLink('website'), renderResourceLink('pdf'), renderResourceLink('github')].filter(Boolean).join('');
     const bottomResources = [
+        renderResourceLink('website', 'project-detail-resource-link'),
         renderResourceLink('pdf', 'project-detail-resource-link'),
         renderResourceLink('github', 'project-detail-resource-link')
     ].filter(Boolean).join('');
@@ -2402,6 +2452,7 @@ function openModal(projectCardOrId, options = {}) {
     const videoUrl = projectCard.dataset.video || '';
     const pdfUrl = projectCard.dataset.pdf || '';
     const githubUrl = projectCard.dataset.github || '';
+    const websiteUrl = getSafeExternalUrl(projectCard.dataset.website || '');
 
     // Parse comma-separated image list
     const images = imagesStr
@@ -2610,6 +2661,7 @@ function openModal(projectCardOrId, options = {}) {
         const linkButtons = [];
         const reportLinkText = getTranslationValue(currentLanguage, 'modal.reportLink') || 'View Full Report (PDF)';
         const codeLinkText = getTranslationValue(currentLanguage, 'modal.codeLink') || 'View Source Code';
+        const websiteLinkText = getTranslationValue(currentLanguage, 'modal.websiteLink') || 'Visit live site';
         const emptyResourcesText = getTranslationValue(currentLanguage, 'modal.emptyResources') || 'Additional resources can be shared upon request.';
         const normalizedPdfUrl = pdfUrl.trim();
         const renderEmptyResources = () => {
@@ -2622,6 +2674,12 @@ function openModal(projectCardOrId, options = {}) {
             fallback.textContent = emptyResourcesText;
             linksContainer.appendChild(fallback);
         };
+
+        if (websiteUrl) {
+            linkButtons.push(
+                `<a href="${escapeHtml(websiteUrl)}" target="_blank" rel="noopener noreferrer" class="modal-link-btn">${escapeHtml(websiteLinkText)}</a>`
+            );
+        }
 
         if (normalizedPdfUrl) {
             linkButtons.push(
