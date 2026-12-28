@@ -63,7 +63,10 @@ const PROJECT_SLUGS = Object.freeze({
     'muscu-app': { en: 'fitness-tracker', fr: 'suivi-musculation' },
     'econometrics-r': { en: 'econometrics', fr: 'econometrie' },
     poppins: { en: 'sharing-boxes', fr: 'boites-partage' },
-    'golden-optic': { en: 'golden-optic', fr: 'golden-optic' }
+    'golden-optic': { en: 'golden-optic', fr: 'golden-optic' },
+    'hackahealth-nfc': { en: 'hackahealth-nfc', fr: 'hackahealth-nfc' },
+    'arttechhack-robotics': { en: 'arttechhack-robotics', fr: 'arttechhack-robotique' },
+    'lauzhack-thousand-futures': { en: 'lauzhack-thousand-futures', fr: 'lauzhack-mille-futurs' }
 });
 
 const PROJECT_SLUG_ALIASES = Object.freeze({
@@ -167,14 +170,17 @@ const translations = {
             categories: {
                 medical: 'Medical Robotics',
                 autonomous: 'Autonomous Systems',
-                software: 'Software & Cloud'
+                software: 'Software & Cloud',
+                hackathons: 'Hackathons'
             },
             headings: {
                 medical: 'Medical Robotics & Rehabilitation Engineering',
                 autonomous: 'Autonomous Systems & Control Engineering',
-                software: 'System, Cloud & Software Infrastructure'
+                software: 'System, Cloud & Software Infrastructure',
+                hackathons: 'Hackathons'
             },
             action: 'View project details',
+            prizeLabel: 'Prize:',
             status: {
                 active: 'Status: Active & Usable',
                 completed: 'Status: Completed',
@@ -201,7 +207,10 @@ const translations = {
                 'muscu-app': 'Designed a two-phase fitness platform spanning a public React/TypeScript design architecture and a private native Android tracker built with Python, Kivy, Buildozer, and SQLite for offline workout and nutrition management.',
                 'econometrics-r': 'Built a comprehensive predictive modeling and computational econometrics pipeline using RStudio to execute multivariate regressions, instrumental variable tracking, and rigorous statistical cross-validation on large-scale datasets.',
                 poppins: 'Designed a smart-sharing locker concept with validated user and market assumptions to address urban resource access and sustainability constraints.',
-                'golden-optic': 'Built and launched the French website and staff CMS for Golden Optic in Colombier. I added a login page so a collaborator can manage the website without me, and an administrator can manage the website and the collaborator accounts.'
+                'golden-optic': 'Built and launched the French website and staff CMS for Golden Optic in Colombier. I added a login page so a collaborator can manage the website without me, and an administrator can manage the website and the collaborator accounts.',
+                'hackahealth-nfc': 'Designed an online communication passport paired with NFC badges and wristbands to replace paper passports for people with communication difficulties. Each patient has a dedicated page managed through Caregiver and Administrator roles. I built the frontend and led end-user validation, with users reporting it was even better than they had hoped.',
+                'arttechhack-robotics': 'Art + robotics conceptual exploration for the Robotics challenge, winner of the Grand Prize with team Mechanical Humans (engineer, painter, interaction designer). Connecting a Boston Dynamics quadruped robot via an MCP, we staged an artistic performance questioning how robots evolve and learn from human intimacy, a deliberate "think out of the box" piece.',
+                'lauzhack-thousand-futures': 'Winner of UBS 1st Place: a financial twin to test a life decision before making it, compare futures in numbers, and walk through them in 3D. Month by month, it computes salary, Swiss taxes, pension, savings, and debt across 1,000 probabilistic outcomes with sourced assumptions, explained by assistant Lia before a 3D walkthrough in real Swiss cities.'
             },
             reports: {
     thesis: {
@@ -284,6 +293,7 @@ const translations = {
             back: 'All Projects',
             atGlance: 'At a glance',
             projectType: 'Project type',
+            prize: 'Prize',
             duration: 'Duration',
             collaboration: 'Collaboration',
             coreMethods: 'Core methods',
@@ -298,6 +308,7 @@ const translations = {
             report: 'View Full Report (PDF)',
             github: 'View Source Code',
             website: 'Visit live site',
+            videoLink: 'Watch video',
             recommendationLink: 'Open full recommendation (PDF)',
             previous: 'Previous Project',
             all: 'All Projects',
@@ -413,14 +424,17 @@ const translations = {
             categories: {
                 medical: 'Robotique médicale',
                 autonomous: 'Systèmes autonomes',
-                software: 'Software & Cloud'
+                software: 'Software & Cloud',
+                hackathons: 'Hackathons'
             },
             headings: {
                 medical: 'Robotique Médicale & Ingénierie de Réhabilitation',
                 autonomous: 'Systèmes Autonomes & Génie du Contrôle',
-                software: 'Infrastructure Système, Cloud & Logicielle'
+                software: 'Infrastructure Système, Cloud & Logicielle',
+                hackathons: 'Hackathons'
             },
             action: 'Voir les détails du projet',
+            prizeLabel: 'Prix :',
             status: {
                 active: 'Statut : Actif & Utilisable',
                 completed: 'Statut : Terminé',
@@ -447,7 +461,10 @@ const translations = {
                 'muscu-app': 'Conception d\'une plateforme fitness en deux phases comprenant une architecture publique en React/TypeScript et un tracker Android natif privÃ© dÃ©veloppÃ© avec Python, Kivy, Buildozer et SQLite.',
                 'econometrics-r': 'CrÃ©ation d\'un pipeline d\'Ã©conomÃ©trie computationnelle sous RStudio pour exÃ©cuter des rÃ©gressions multivariÃ©es, des analyses de variables instrumentales et des validations statistiques rigoureuses.',
                 poppins: 'Conception d\'un systÃ¨me de casiers partagÃ©s connectÃ©s avec validation des hypothÃ¨ses d\'usage et de marchÃ© pour rÃ©pondre aux contraintes de durabilitÃ© urbaine.',
-                'golden-optic': 'Conception et mise en ligne du site français et du CMS pour Golden Optic à Colombier. J\'ai ajouté une page de connexion : un collaborateur peut gérer le site sans moi, et un administrateur peut gérer le site ainsi que les comptes collaborateurs.'
+                'golden-optic': 'Conception et mise en ligne du site français et du CMS pour Golden Optic à Colombier. J\'ai ajouté une page de connexion : un collaborateur peut gérer le site sans moi, et un administrateur peut gérer le site ainsi que les comptes collaborateurs.',
+                'hackahealth-nfc': 'Conception d\'un passeport de communication en ligne couplé à des badges et bracelets NFC pour remplacer le livret papier des personnes ayant des difficultés de communication. Chaque patient dispose d\'une page dédiée, gérée via des rôles Soignant et Administrateur. J\'ai réalisé le frontend et mené la validation utilisateurs, qui l\'ont jugé encore meilleur que ce qu\'ils avaient espéré.',
+                'arttechhack-robotics': 'Exploration conceptuelle mêlant art et robotique pour le challenge Robotics, lauréate du Grand Prize avec l\'équipe Mechanical Humans (ingénieur, peintre, interaction designer). En connectant un robot quadrupède Boston Dynamics via un MCP, nous avons créé une performance artistique interrogeant l\'apprentissage des robots face aux relations humaines, une approche « think out of the box ».',
+                'lauzhack-thousand-futures': 'Lauréat du 1er prix UBS : un jumeau financier pour tester une décision de vie avant de la prendre, comparer les futurs en chiffres puis les parcourir en 3D. Le moteur calcule mois par mois salaire, impôts suisses, prévoyance, épargne et dettes sur 1 000 scénarios probabilistes sourcés, expliqués par l\'assistant Lia avant une visite 3D dans de vraies villes suisses.'
             },
             reports: {
                 thesis: 'Cette recherche détaille un protocole expérimental multimodal combinant mesures cinématiques, signaux EMG et analyse computationnelle afin d\'évaluer l\'adaptation neuromusculaire induite par l\'assistance d\'un exosquelette de membre supérieur.',
@@ -464,7 +481,10 @@ const translations = {
                 'muscu-app': 'Le projet présente une architecture applicative en deux phases, combinant un prototype React/TypeScript public et un tracker Android local construit avec Python, Kivy, Buildozer et SQLite.',
                 'econometrics-r': 'Le rapport détaille un pipeline d\'économétrie computationnelle sous RStudio, intégrant régressions multivariées, variables instrumentales, tests statistiques et validation de modèles prédictifs.',
                 poppins: 'Le projet présente la conception d\'un système de casiers partagés connectés, avec validation du marché, analyse des parties prenantes et conception d\'une expérience utilisateur orientée durabilité.',
-                'golden-optic': 'Le projet présente le site français de Golden Optic, avec une page de connexion : un collaborateur gère le site sans le développeur, et un administrateur gère le site ainsi que les comptes collaborateurs.'
+                'golden-optic': 'Le projet présente le site français de Golden Optic, avec une page de connexion : un collaborateur gère le site sans le développeur, et un administrateur gère le site ainsi que les comptes collaborateurs.',
+                'hackahealth-nfc': 'Passeport de communication numérique couplé à des badges et bracelets NFC pour remplacer le livret papier des patients, avec rôles Soignant et Administrateur, développé en frontend et validé auprès des utilisateurs finaux.',
+                'arttechhack-robotics': 'Performance artistique et exploration conceptuelle art + robotique récompensée par le Grand Prize, connectant un robot quadrupède Boston Dynamics via un MCP au sein d\'une équipe interdisciplinaire.',
+                'lauzhack-thousand-futures': 'Jumeau financier lauréat du 1er prix UBS permettant de simuler des choix de vie sur 1 000 scénarios probabilistes suisses, avec explications par l\'assistant Lia et visite 3D.'
             },
             cards: {
                 thesis: {
@@ -558,6 +578,30 @@ const translations = {
                     collaboration: 'Site web et système de contenu commandés pour Golden Optic, un magasin d\'optique à Colombier, dans le canton de Neuchâtel.',
                     badge: 'Site client',
                     tags: ['Astro', 'React', 'Supabase', 'PostgreSQL', 'Tailwind CSS', 'Netlify']
+                },
+                'hackahealth-nfc': {
+                    title: 'Hacka\'Health, Passeport de communication NFC',
+                    date: '9 au 11 octobre 2026',
+                    description: 'Conception d\'un passeport de communication en ligne couplé à des badges et bracelets NFC pour remplacer le livret papier des personnes ayant des difficultés de communication. Chaque patient dispose d\'une page dédiée, gérée via des rôles Soignant et Administrateur. J\'ai réalisé le frontend et mené la validation utilisateurs, qui l\'ont jugé encore meilleur que ce qu\'ils avaient espéré.',
+                    collaboration: 'Hacka\'Health 2026, Projet Eben-Hézer (développement frontend et validation auprès des utilisateurs finaux).',
+                    badge: 'Hacka\'Health 2026',
+                    tags: ['NFC', 'Développement Frontend', 'Validation utilisateurs', 'Gestion des rôles', 'Technologies d\'assistance']
+                },
+                'arttechhack-robotics': {
+                    title: 'Art\'Tech\'Hack, Robotics (Grand Prize)',
+                    date: '23 au 25 octobre 2026',
+                    description: 'Exploration conceptuelle mêlant art et robotique pour le challenge Robotics, lauréate du Grand Prize avec l\'équipe Mechanical Humans (ingénieur, peintre, interaction designer). En connectant un robot quadrupède Boston Dynamics via un MCP, nous avons créé une performance artistique interrogeant l\'apprentissage des robots face aux relations humaines, une approche « think out of the box ».',
+                    collaboration: 'Art\'Tech\'Hack, Équipe Mechanical Humans (ingénieur, peintre et interaction designer).',
+                    badge: 'Art\'Tech\'Hack 2026',
+                    tags: ['Art & Robotique', 'Exploration conceptuelle', 'Boston Dynamics', 'MCP', 'Interdisciplinaire']
+                },
+                'lauzhack-thousand-futures': {
+                    title: 'LauzHack, One Life, A Thousand Futures',
+                    date: '21 au 22 novembre 2026',
+                    description: 'Lauréat du 1er prix UBS : un jumeau financier pour tester une décision de vie avant de la prendre, comparer les futurs en chiffres puis les parcourir en 3D. Le moteur calcule mois par mois salaire, impôts suisses, prévoyance, épargne et dettes sur 1 000 scénarios probabilistes sourcés, expliqués par l\'assistant Lia avant une visite 3D dans de vraies villes suisses.',
+                    collaboration: 'LauzHack, Challenge UBS (1re place). Persona fictif (Alexia) ; ne constitue pas un conseil financier.',
+                    badge: 'LauzHack 2026',
+                    tags: ['Jumeau financier', 'Simulation probabiliste', 'Visualisation 3D', 'Assistant IA (Lia)', 'Finance suisse']
                 }
             }
         },
@@ -579,6 +623,7 @@ const translations = {
             back: 'Tous les projets',
             atGlance: 'En bref',
             projectType: 'Type de projet',
+            prize: 'Prix',
             duration: 'Durée',
             collaboration: 'Collaboration',
             coreMethods: 'Méthodes principales',
@@ -593,6 +638,7 @@ const translations = {
             report: 'Voir le rapport complet (PDF)',
             github: 'Voir le code source',
             website: 'Voir le site',
+            videoLink: 'Voir la vidéo',
             recommendationLink: 'Ouvrir la recommandation complète (PDF)',
             previous: 'Projet précédent',
             all: 'Tous les projets',
@@ -754,7 +800,7 @@ function applyProjectCardTranslations(language) {
 
         if (titleEl) titleEl.textContent = translation.title || original.title;
         if (dateEl) {
-            const translatedDate = translateProjectDateText(language, original.date);
+            const translatedDate = translation.date || translateProjectDateText(language, original.date);
             dateEl.textContent = translatedDate || original.date;
             if (card.dataset.projectDate) card.dataset.projectDate = translatedDate || original.date;
         }
@@ -991,6 +1037,30 @@ Public pages are rendered on the server with Astro. Staff edit in a same-origin 
 The production site runs as a server-rendered application on Netlify. Accounts, revisions, and private media are stored in PostgreSQL through Supabase, in eu-central-2 (Zurich). A publication is visible on the next request, without rebuilding the site. Uploaded photographs are checked, stripped of metadata, and normalized before they can appear. Drafts and unpublished media stay behind authentication.`
 };
 
+projectData['hackahealth-nfc'] = {
+    report: `We designed an online communication passport to help people with communication difficulties share essential information effortlessly. We created NFC badges and used NFC wristbands worn by patients, replacing their paper communication passport, which was hard to show and incomplete because it lacked sounds and gestures.
+
+Each patient has a dedicated communication page accessible via NFC. The web platform supports two additional roles: Caregivers can create, edit, archive, or delete a patient's page and assign an NFC tag (wristband or necklace), while Administrators can add, archive, or delete both patients and caregivers.
+
+My role focused on frontend development and validation with end users. Their feedback was enthusiastic, and they told us the result was even better than they had hoped.`
+};
+
+projectData['arttechhack-robotics'] = {
+    report: `Created for the Art'Tech'Hack Robotics challenge (one of four challenges), this art + robotics conceptual exploration won the overall Grand Prize with team Mechanical Humans, an interdisciplinary team bringing together an engineer (myself), a painter, and an interaction designer.
+
+Rather than a pure engineering exercise, the project was conceived as an artistic performance and "think out of the box" reflection on how robotics evolves and how robots learn from humans. Connecting a Boston Dynamics quadruped robot via an MCP, and converging with the painter's artistic focus on love, we explored the idea of intimacy between two robots, questioning the notion that intimacy serves solely reproduction and asking what a robot can learn from human relational concepts.
+
+I took part as the engineer in this interdisciplinary team.`
+};
+
+projectData['lauzhack-thousand-futures'] = {
+    report: `One Life, A Thousand Futures won UBS 1st Place at LauzHack. Its goal is to let people test a life decision before making it: compare futures in numbers, then walk through them in 3D.
+
+Illustrated through Alexia, a fictional 20-year-old student in Lausanne with CHF 8,000 saved deciding between starting work, doing a master's, or moving abroad, the financial twin turns each choice into a plan. Users can drag additional life events onto a timeline (moving cities, buying a home, having a child, retiring earlier, or living through a market crash). Month by month, the twin computes salary, Swiss taxes, pension, savings, and debt, compares every plan to carrying on as today, and exposes every assumption with its source.
+
+Because markets, inflation, and jobs are uncertain, the twin simulates 1,000 possible outcomes to show both a typical trajectory and realistic upside/downside bounds. Lia, our assistant, explains the results in plain language strictly grounded in the twin's calculated numbers, before users walk through each future in 3D, from a first flat to retirement, in real Swiss cities. (Alexia is fictional, and none of this constitutes financial advice.)`
+};
+
 const projectDataFr = {
     thesis: {
         report: `Cette recherche visait à quantifier les stratégies d'adaptation neuromusculaire et cinématique induites par un exosquelette commercial du membre supérieur (ArmeoPower) à travers une analyse multimodale. En combinant électromyographie de surface à 8 canaux (EMG) et capture optique du mouvement par système Vicon, l'étude a permis de reconstruire des stratégies internes de contrôle moteur que les journaux robotiques cliniques standards, souvent traités comme des boîtes noires, ne permettent pas d'observer directement.
@@ -1100,6 +1170,27 @@ J'ai ajouté une page de connexion pour que le magasin gère le site sans moi. U
 Les pages publiques sont rendues côté serveur avec Astro. L'équipe édite dans un espace React de même origine, qui n'écrit que des champs de texte autorisés et des références d'images. La mise en page, la navigation et les scripts restent donc fixes. Chaque page, ainsi que la fiche partagée du commerce, conserve un historique de révisions immuables, un brouillon et une publication. L'enregistrement vérifie la version attendue du brouillon, afin que deux personnes ne s'écrasent pas silencieusement. Publier une page ne publie pas les autres.
 
 Le site de production tourne en rendu serveur sur Netlify. Les comptes, les révisions et les médias privés sont stockés dans PostgreSQL via Supabase, dans la région eu-central-2 (Zurich). Une publication est visible à la requête suivante, sans reconstruire le site. Les photographies déposées sont contrôlées, débarrassées de leurs métadonnées et normalisées avant de pouvoir apparaître. Les brouillons et les médias non publiés restent derrière l'authentification.`
+    },
+    'hackahealth-nfc': {
+        report: `Nous avons conçu un passeport de communication en ligne pour aider les personnes ayant des difficultés de communication. Nous avons créé des badges NFC et utilisé des bracelets NFC portés au poignet par les patients, afin de remplacer le passeport de communication papier qu'ils utilisaient jusqu'ici, difficile à montrer et incomplet, car dépourvu de sons et de gestes.
+
+Chaque patient dispose de sa page dédiée accessible par NFC. La plateforme intègre deux autres rôles : le Soignant, qui peut créer, modifier, archiver ou supprimer la page d'un patient et lui assigner un support NFC (bracelet ou collier), et l'Administrateur, qui peut ajouter, archiver ou supprimer des patients ainsi que des soignants.
+
+Mon rôle a porté sur le développement frontend et la validation auprès des utilisateurs finaux. Leur retour a été très positif : ils ont estimé que le résultat était encore meilleur que ce qu'ils avaient espéré.`
+    },
+    'arttechhack-robotics': {
+        report: `Réalisé dans le cadre du challenge Robotics d'Art'Tech'Hack (parmi quatre challenges), ce projet mêlant art et robotique a remporté le Grand Prize avec l'équipe Mechanical Humans, une équipe interdisciplinaire réunissant un ingénieur (moi-même), une peintre et une interaction designer.
+
+Pensé davantage comme une performance artistique et une exploration conceptuelle « think out of the box » que comme un projet d'ingénierie pure, le travail interroge l'évolution de la robotique et la manière dont les robots apprennent des humains. En connectant un robot quadrupède Boston Dynamics via un MCP, et en convergeant avec la démarche de la peintre autour de l'amour, nous avons mis en scène l'idée d'intimité entre deux robots, en montrant qu'elle ne se réduit pas à la reproduction et que le robot peut apprendre de ces dimensions relationnelles humaines.
+
+J'ai participé en tant qu'ingénieur au sein de cette équipe interdisciplinaire.`
+    },
+    'lauzhack-thousand-futures': {
+        report: `One Life, A Thousand Futures a remporté le 1er prix UBS (UBS 1st Place) lors de LauzHack. Le projet permet de tester une décision de vie avant de la prendre : comparer différents futurs en chiffres, puis les parcourir en 3D.
+
+Illustré à travers Alexia, une étudiante fictive de 20 ans à Lausanne disposant de 8 000 CHF d'économies et hésitant entre travailler, faire un master ou partir à l'étranger, le jumeau financier transforme chaque choix en plan complet. L'utilisateur peut glisser des événements de vie sur une frise chronologique (déménagement, achat immobilier, naissance d'un enfant, retraite anticipée ou krach boursier). Mois par mois, le jumeau calcule le salaire, les impôts suisses, la prévoyance, l'épargne et les dettes, compare chaque plan à la trajectoire actuelle et permet de vérifier chaque hypothèse avec sa source.
+
+Face à l'incertitude des marchés, de l'inflation et de l'emploi, le moteur simule 1 000 issues possibles pour montrer le résultat typique ainsi que les scénarios réalistes les plus favorables et les plus défavorables. Lia, notre assistant, explique ces résultats en langage clair en s'appuyant uniquement sur les chiffres calculés par le jumeau, avant que l'utilisateur ne puisse parcourir chaque futur en 3D, du premier appartement à la retraite, dans de vraies villes suisses. (Alexia est un personnage fictif et cet outil ne constitue pas un conseil financier.)`
     }
 };
 
@@ -2113,17 +2204,30 @@ function getReadableAssetName(assetUrl, fallback = '') {
 }
 
 function getYouTubeEmbedUrl(videoUrl) {
-    if (!/(?:youtube\.com|youtu\.be)/i.test(videoUrl)) return '';
-
-    try {
-        const url = new URL(videoUrl);
-        const videoId = url.hostname.includes('youtu.be')
-            ? url.pathname.split('/').filter(Boolean)[0]
-            : url.searchParams.get('v') || url.pathname.split('/').filter(Boolean).pop();
-        return videoId ? `https://www.youtube.com/embed/${videoId}` : '';
-    } catch (error) {
-        return '';
+    if (/(?:youtube\.com|youtu\.be)/i.test(videoUrl)) {
+        try {
+            const url = new URL(videoUrl);
+            const videoId = url.hostname.includes('youtu.be')
+                ? url.pathname.split('/').filter(Boolean)[0]
+                : url.searchParams.get('v') || url.pathname.split('/').filter(Boolean).pop();
+            return videoId ? `https://www.youtube.com/embed/${videoId}` : '';
+        } catch (error) {
+            return '';
+        }
     }
+
+    if (/vimeo\.com/i.test(videoUrl)) {
+        try {
+            const url = new URL(videoUrl);
+            const segments = url.pathname.split('/').filter(Boolean);
+            const videoId = segments.find((seg) => /^\d+$/.test(seg));
+            return videoId ? `https://player.vimeo.com/video/${videoId}` : '';
+        } catch (error) {
+            return '';
+        }
+    }
+
+    return '';
 }
 
 function getProjectDetailModel(card) {
@@ -2171,7 +2275,9 @@ function getProjectDetailModel(card) {
         title,
         description,
         badge: translation.badge || original.badge,
-        date: translateProjectDateText(currentLanguage, original.date),
+        date: translation.date || translateProjectDateText(currentLanguage, original.date),
+        projectType: card.dataset.projectType || translation.badge || original.badge,
+        prize: String(card.dataset.prize || '').trim(),
         collaboration,
         report,
         tags,
@@ -2224,6 +2330,12 @@ function renderProjectDetail(card) {
         if (type === 'website' && project.website) {
             return `<a class="${className}" href="${escapeHtml(project.website)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label('website', 'Visit live site'))}</a>`;
         }
+        if (type === 'video' && project.videos.length > 0) {
+            const vimeoVideo = project.videos.find((v) => /vimeo\.com/i.test(v));
+            if (vimeoVideo) {
+                return `<a class="${className}" href="${escapeHtml(vimeoVideo)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label('videoLink', 'Watch video'))}</a>`;
+            }
+        }
         return '';
     };
 
@@ -2265,9 +2377,10 @@ function renderProjectDetail(card) {
             </article>`;
     }).join('');
 
-    const primaryLinks = [renderResourceLink('website'), renderResourceLink('pdf'), renderResourceLink('github')].filter(Boolean).join('');
+    const primaryLinks = [renderResourceLink('website'), renderResourceLink('video'), renderResourceLink('pdf'), renderResourceLink('github')].filter(Boolean).join('');
     const bottomResources = [
         renderResourceLink('website', 'project-detail-resource-link'),
+        renderResourceLink('video', 'project-detail-resource-link'),
         renderResourceLink('pdf', 'project-detail-resource-link'),
         renderResourceLink('github', 'project-detail-resource-link')
     ].filter(Boolean).join('');
@@ -2286,8 +2399,9 @@ function renderProjectDetail(card) {
                     <section class="project-detail-glance" aria-labelledby="project-glance-title">
                         <h2 id="project-glance-title">${escapeHtml(label('atGlance', 'At a glance'))}</h2>
                         <dl>
-                            ${renderFact(label('projectType', 'Project type'), project.badge)}
+                            ${renderFact(label('projectType', 'Project type'), project.projectType)}
                             ${renderFact(label('duration', 'Duration'), project.date)}
+                            ${renderFact(label('prize', 'Prize'), project.prize)}
                             ${renderFact(label('collaboration', 'Collaboration'), collaborationSummary)}
                             ${renderFact(label('coreMethods', 'Core methods'), project.tags.slice(0, 4).join(' · '))}
                         </dl>
@@ -2581,14 +2695,13 @@ function openModal(projectCardOrId, options = {}) {
             figure.className = 'modal-gallery-item modal-gallery-item--video';
 
             const isYoutubeUrl = /(?:youtube\.com|youtu\.be)/i.test(videoUrlItem);
+            const embedUrlFromHelper = getYouTubeEmbedUrl(videoUrlItem);
 
             let videoTitle = (filenameToTitle(videoUrlItem) || '').trim();
             if (!videoTitle) videoTitle = (title || 'Media').trim();
 
-            if (isYoutubeUrl) {
-                const embedUrl = videoUrlItem.includes('youtu.be')
-                    ? `https://www.youtube.com/embed/${videoUrlItem.split('/').pop()?.split('?')[0]}`
-                    : videoUrlItem.replace('watch?v=', 'embed/').replace('&feature=share', '');
+            if (embedUrlFromHelper) {
+                const embedUrl = embedUrlFromHelper;
 
                 const iframe = document.createElement('iframe');
                 iframe.src = embedUrl;
@@ -2606,7 +2719,7 @@ function openModal(projectCardOrId, options = {}) {
                 figure.appendChild(caption);
 
                 // Try fetching the canonical video title via YouTube oEmbed
-                try {
+                if (isYoutubeUrl) try {
                     fetch(`https://www.youtube.com/oembed?url=${encodeURIComponent(videoUrlItem)}&format=json`)
                         .then((res) => {
                             if (!res.ok) throw new Error('oEmbed fetch failed');

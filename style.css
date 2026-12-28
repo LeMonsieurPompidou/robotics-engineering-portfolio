@@ -1409,3 +1409,68 @@
     letter-spacing: 0.16em;
     text-transform: uppercase;
 }
+
+.project-badge--award {
+    border-color: rgba(178, 138, 61, 0.45);
+    background: rgba(254, 249, 235, 0.96);
+    color: #8a641b;
+}
+
+.project-thumb--arttechhack {
+    background:
+        radial-gradient(circle at 20% 22%, rgba(217, 119, 6, 0.34), transparent 46%),
+        radial-gradient(circle at 82% 78%, rgba(182, 55, 2, 0.28), transparent 48%),
+        linear-gradient(145deg, #171923 0%, #27222b 100%);
+}
+
+.project-thumb--lauzhack {
+    background:
+        radial-gradient(circle at 18% 24%, rgba(56, 189, 248, 0.26), transparent 46%),
+        radial-gradient(circle at 82% 78%, rgba(16, 185, 129, 0.24), transparent 48%),
+        linear-gradient(145deg, #0f172a 0%, #1e293b 100%);
+}
+
+.project-thumb-hackathon-mark {
+    display: grid;
+    justify-items: center;
+    gap: 0.38rem;
+    padding: 0 1.25rem;
+    color: #f8fafc;
+    text-align: center;
+}
+
+.project-thumb-hackathon-mark span {
+    font: 700 1.18rem/1.15 var(--font-family);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.project-thumb-hackathon-mark small {
+    color: #e2b857;
+    font: 600 0.7rem/1.1 var(--font-family-mono);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.project-type {
+    margin: 0.2rem var(--space-4) 0;
+    color: var(--text-muted);
+    font: 700 0.7rem var(--font-family-mono);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.project-prize {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    width: fit-content;
+    margin: 0.7rem var(--space-4) 0;
+    padding: 0.28rem 0.55rem;
+    border: 1px solid rgba(178, 138, 61, 0.45);
+    border-radius: 999px;
+    background: rgba(254, 249, 235, 0.96);
+    color: #8a641b;
+    font: 700 0.72rem/1.2 var(--font-family-mono);
+    letter-spacing: 0.03em;
+}
