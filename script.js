@@ -181,6 +181,7 @@ const translations = {
             },
             action: 'View project details',
             prizeLabel: 'Prize:',
+            hackahealthFormat: 'Format: Non-competitive hackathon',
             status: {
                 active: 'Status: Active & Usable',
                 completed: 'Status: Completed',
@@ -294,6 +295,7 @@ const translations = {
             atGlance: 'At a glance',
             projectType: 'Project type',
             prize: 'Prize',
+            format: 'Format',
             duration: 'Duration',
             collaboration: 'Collaboration',
             coreMethods: 'Core methods',
@@ -435,6 +437,7 @@ const translations = {
             },
             action: 'Voir les détails du projet',
             prizeLabel: 'Prix :',
+            hackahealthFormat: 'Format : Hackathon non compétitif',
             status: {
                 active: 'Statut : Actif & Utilisable',
                 completed: 'Statut : Terminé',
@@ -442,7 +445,7 @@ const translations = {
             },
             search: {
                 label: 'Rechercher des projets',
-                placeholder: 'Rechercher par projet, outil ou méthode',
+                placeholder: 'Rechercher un projet, outil…',
                 clear: 'Effacer',
                 empty: 'Aucun projet trouvé. Essayez un autre terme.'
             },
@@ -581,6 +584,7 @@ const translations = {
                 },
                 'hackahealth-nfc': {
                     title: 'Hacka\'Health, Passeport de communication NFC',
+                    format: 'Hackathon non compétitif',
                     date: '9 au 11 octobre 2026',
                     description: 'Conception d\'un passeport de communication en ligne couplé à des badges et bracelets NFC pour remplacer le livret papier des personnes ayant des difficultés de communication. Chaque patient dispose d\'une page dédiée, gérée via des rôles Soignant et Administrateur. J\'ai réalisé le frontend et mené la validation utilisateurs, qui l\'ont jugé encore meilleur que ce qu\'ils avaient espéré.',
                     collaboration: 'Hacka\'Health 2026, Projet Eben-Hézer (développement frontend et validation auprès des utilisateurs finaux).',
@@ -588,7 +592,7 @@ const translations = {
                     tags: ['NFC', 'Développement Frontend', 'Validation utilisateurs', 'Gestion des rôles', 'Technologies d\'assistance']
                 },
                 'arttechhack-robotics': {
-                    title: 'Art\'Tech\'Hack, Robotics (Grand Prize)',
+                    title: 'Art\'Tech\'Hack, Robotique (Grand Prize)',
                     date: '23 au 25 octobre 2026',
                     description: 'Exploration conceptuelle mêlant art et robotique pour le challenge Robotics, lauréate du Grand Prize avec l\'équipe Mechanical Humans (ingénieur, peintre, interaction designer). En connectant un robot quadrupède Boston Dynamics via un MCP, nous avons créé une performance artistique interrogeant l\'apprentissage des robots face aux relations humaines, une approche « think out of the box ».',
                     collaboration: 'Art\'Tech\'Hack, Équipe Mechanical Humans (ingénieur, peintre et interaction designer).',
@@ -624,6 +628,7 @@ const translations = {
             atGlance: 'En bref',
             projectType: 'Type de projet',
             prize: 'Prix',
+            format: 'Format',
             duration: 'Durée',
             collaboration: 'Collaboration',
             coreMethods: 'Méthodes principales',
@@ -2203,6 +2208,21 @@ function getReadableAssetName(assetUrl, fallback = '') {
     return label || fallback;
 }
 
+const galleryCaptions = {
+    'previous_communication_passport.jpeg': { en: 'Previous paper communication passport', fr: 'Ancien passeport de communication papier' },
+    'patient_page.png': { en: 'Dedicated patient page', fr: 'Page patient dédiée' },
+    'connexion_page.png': { en: 'Login page', fr: 'Page de connexion' },
+    'after_connexion.png': { en: 'Post-login view', fr: 'Vue après connexion' },
+    'profil_page_for_admin.png': { en: 'Admin profile page', fr: 'Page profil administrateur' }
+};
+
+function getGalleryCaption(assetUrl, fallback = '') {
+    const filename = String(assetUrl || '').split('/').pop()?.split('?')[0] || '';
+    const caption = galleryCaptions[filename];
+    if (caption) return caption[currentLanguage] || caption.en;
+    return getReadableAssetName(assetUrl, fallback);
+}
+
 function getYouTubeEmbedUrl(videoUrl) {
     if (/(?:youtube\.com|youtu\.be)/i.test(videoUrl)) {
         try {
@@ -2278,6 +2298,7 @@ function getProjectDetailModel(card) {
         date: translation.date || translateProjectDateText(currentLanguage, original.date),
         projectType: card.dataset.projectType || translation.badge || original.badge,
         prize: String(card.dataset.prize || '').trim(),
+        format: card.dataset.format ? (getTranslationValue(currentLanguage, 'projects.cards.' + projectId + '.format') || String(card.dataset.format).trim()) : '',
         collaboration,
         report,
         tags,
@@ -2356,13 +2377,17 @@ function renderProjectDetail(card) {
             </figure>`;
     };
 
-    const renderImage = (imageUrl) => `
-        <figure class="project-detail-media-item">
+    const containImages = project.projectId === 'hackahealth-nfc';
+    const renderImage = (imageUrl) => {
+        const caption = getGalleryCaption(imageUrl, project.title);
+        return `
+        <figure class="project-detail-media-item${containImages ? ' project-detail-media-item--contain' : ''}">
             <a href="${escapeHtml(imageUrl)}" target="_blank" rel="noopener noreferrer">
-                <img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(getReadableAssetName(imageUrl, project.title))}" loading="lazy">
+                <img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(caption)}" loading="lazy">
             </a>
-            <figcaption>${escapeHtml(getReadableAssetName(imageUrl, project.title))}</figcaption>
+            <figcaption>${escapeHtml(caption)}</figcaption>
         </figure>`;
+    };
 
     const recommendationsHtml = project.recommendations.map((recommendation) => {
         const citation = formatRecommendationCitation(recommendation.pdf);
@@ -2402,6 +2427,7 @@ function renderProjectDetail(card) {
                             ${renderFact(label('projectType', 'Project type'), project.projectType)}
                             ${renderFact(label('duration', 'Duration'), project.date)}
                             ${renderFact(label('prize', 'Prize'), project.prize)}
+                            ${renderFact(label('format', 'Format'), project.format)}
                             ${renderFact(label('collaboration', 'Collaboration'), collaborationSummary)}
                             ${renderFact(label('coreMethods', 'Core methods'), project.tags.slice(0, 4).join(' · '))}
                         </dl>
