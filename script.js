@@ -210,7 +210,7 @@ const translations = {
                 poppins: 'Designed a smart-sharing locker concept with validated user and market assumptions to address urban resource access and sustainability constraints.',
                 'golden-optic': 'Built and launched the French website and staff CMS for Golden Optic in Colombier. I added a login page so a collaborator can manage the website without me, and an administrator can manage the website and the collaborator accounts.',
                 'hackahealth-nfc': 'Designed an online communication passport paired with NFC badges and wristbands to replace paper passports for people with communication difficulties. Each patient has a dedicated page managed through Caregiver and Administrator roles. I built the frontend and led end-user validation, with users reporting it was even better than they had hoped.',
-                'arttechhack-robotics': 'Art + robotics conceptual exploration for the Robotics challenge, winner of the Grand Prize with team Mechanical Humans (engineer, painter, interaction designer). Connecting a Boston Dynamics quadruped robot via an MCP, we staged an artistic performance questioning how robots evolve and learn from human intimacy, a deliberate "think out of the box" piece.',
+                'arttechhack-robotics': 'Art + robotics conceptual exploration for the Robotics challenge, winner of the Grand Prize with team Mechanical Humans (engineer, painter, interaction designer). Connecting a Boston Dynamics quadruped robot via an MCP, we staged an artistic performance questioning how robots evolve and learn from human emotional connection, a deliberate "think out of the box" piece.',
                 'lauzhack-thousand-futures': 'Winner of UBS 1st Place: a financial twin to test a life decision before making it, compare futures in numbers, and walk through them in 3D. Month by month, it computes salary, Swiss taxes, pension, savings, and debt across 1,000 probabilistic outcomes with sourced assumptions, explained by assistant Lia before a 3D walkthrough in real Swiss cities.'
             },
             reports: {
@@ -1053,7 +1053,7 @@ My role focused on frontend development and validation with end users. Their fee
 projectData['arttechhack-robotics'] = {
     report: `Created for the Art'Tech'Hack Robotics challenge (one of four challenges), this art + robotics conceptual exploration won the overall Grand Prize with team Mechanical Humans, an interdisciplinary team bringing together an engineer (myself), a painter, and an interaction designer.
 
-Rather than a pure engineering exercise, the project was conceived as an artistic performance and "think out of the box" reflection on how robotics evolves and how robots learn from humans. Connecting a Boston Dynamics quadruped robot via an MCP, and converging with the painter's artistic focus on love, we explored the idea of intimacy between two robots, questioning the notion that intimacy serves solely reproduction and asking what a robot can learn from human relational concepts.
+Rather than a pure engineering exercise, the project was conceived as an artistic performance and "think out of the box" reflection on how robotics evolves and how robots learn from humans. Connecting a Boston Dynamics quadruped robot via an MCP, and converging with the painter's artistic focus on love, we explored relational proximity and a choreographed dialogue between two robots, questioning the notion that emotional connection serves solely reproduction and asking what a robot can learn from human relational concepts.
 
 I took part as the engineer in this interdisciplinary team.`
 };
@@ -1186,7 +1186,7 @@ Mon rôle a porté sur le développement frontend et la validation auprès des u
     'arttechhack-robotics': {
         report: `Réalisé dans le cadre du challenge Robotics d'Art'Tech'Hack (parmi quatre challenges), ce projet mêlant art et robotique a remporté le Grand Prize avec l'équipe Mechanical Humans, une équipe interdisciplinaire réunissant un ingénieur (moi-même), une peintre et une interaction designer.
 
-Pensé davantage comme une performance artistique et une exploration conceptuelle « think out of the box » que comme un projet d'ingénierie pure, le travail interroge l'évolution de la robotique et la manière dont les robots apprennent des humains. En connectant un robot quadrupède Boston Dynamics via un MCP, et en convergeant avec la démarche de la peintre autour de l'amour, nous avons mis en scène l'idée d'intimité entre deux robots, en montrant qu'elle ne se réduit pas à la reproduction et que le robot peut apprendre de ces dimensions relationnelles humaines.
+Pensé davantage comme une performance artistique et une exploration conceptuelle « think out of the box » que comme un projet d'ingénierie pure, le travail interroge l'évolution de la robotique et la manière dont les robots apprennent des humains. En connectant un robot quadrupède Boston Dynamics via un MCP, et en convergeant avec la démarche de la peintre autour de l'amour, nous avons mis en scène un dialogue chorégraphié entre deux robots, en explorant leur proximité relationnelle et en montrant qu'elle ne se réduit pas à la reproduction et que le robot peut apprendre de ces dimensions relationnelles humaines.
 
 J'ai participé en tant qu'ingénieur au sein de cette équipe interdisciplinaire.`
     },

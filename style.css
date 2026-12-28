@@ -1524,3 +1524,88 @@
     font: 700 0.72rem/1.2 var(--font-family-mono);
     letter-spacing: 0.03em;
 }
+
+
+/* Hackathon cover motifs for Art'Tech'Hack and LauzHack (no photo available in assets) */
+.project-thumb--arttechhack,
+.project-thumb--lauzhack {
+    position: relative;
+}
+
+.project-thumb-motif {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.project-thumb-motif .motif-stroke,
+.project-thumb-motif .motif-line {
+    fill: none;
+    stroke: rgba(248, 250, 252, 0.42);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.project-thumb-motif .motif-line {
+    stroke: rgba(248, 250, 252, 0.12);
+}
+
+.project-thumb-motif .motif-node {
+    fill: #0f172a;
+    stroke: rgba(226, 184, 87, 0.75);
+    stroke-width: 2;
+}
+
+.project-thumb-motif .motif-accent {
+    fill: none;
+    stroke: rgba(226, 184, 87, 0.8);
+    stroke-width: 2;
+    stroke-linejoin: round;
+}
+
+.project-thumb-motif .motif-accent-fill {
+    fill: rgba(226, 184, 87, 0.8);
+}
+
+.project-thumb--arttechhack .project-thumb-hackathon-mark,
+.project-thumb--lauzhack .project-thumb-hackathon-mark {
+    position: relative;
+    z-index: 1;
+    padding: 0.45rem 0.9rem;
+    border-radius: 6px;
+    background: rgba(15, 18, 28, 0.42);
+}
+
+
+/* Prize pills: stronger hierarchy so awards stand out on the overview */
+.project-prize {
+    gap: 0.4rem;
+    padding: 0.34rem 0.7rem 0.34rem 0.55rem;
+    border: 1.5px solid #b28a3d;
+    background: linear-gradient(135deg, #fbf1d3 0%, #f6e3ab 100%);
+    box-shadow: 0 2px 6px rgba(138, 100, 27, 0.16);
+    color: #6b4a0d;
+    font-size: 0.76rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.project-prize-icon {
+    width: 15px;
+    height: 15px;
+    flex: 0 0 15px;
+    fill: none;
+    stroke: #8a641b;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Video embeds keep a responsive 16:9 frame */
+.project-detail-media-item--video iframe,
+.project-detail-media-item--video video {
+    aspect-ratio: 16 / 9;
+}
