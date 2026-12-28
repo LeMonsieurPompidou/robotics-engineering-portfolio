@@ -971,9 +971,11 @@ projectData['ephemeral-vpn'] = {
     The core infrastructure manages full cryptographic key isolation using programmatic asymmetric generation, injecting customized cloud-init directives to enforce packet forwarding, automated iptables NAT masquerading, and immediate system configurations. Upon provisioning, the pipeline writes local desktop client profiles and automatically generates an interactive HTML dashboard embedding a standalone QR code for fast mobile synchronization. The lifecycle is fully wrapped by a dedicated multi-platform Python desktop application (built with Kivy and Builder.io) that serves as an intuitive graphical operator interface to orchestrate secure deployment, retrieve live outputs, and trigger complete, zero-trust infrastructure teardowns.`
 };
 
+/* Temporarily hidden: Musculation & Nutrition Tracker Ecosystem
 projectData['muscu-app'] = {
     report: `This personal engineering initiative focuses on creating a comprehensive, locally constrained mobile tracking system combining bodybuilding logging, caloric tracking, and workout timers. The project was executed in two structural phases. The first phase involved complete UI/UX benchmarking and layout prototyping, resulting in an open-source design dashboard built using React, TypeScript, and shadcn/ui to map out views, state management, and user flows. The second phase translated these concepts into a production-ready pipeline, utilizing Python and the Kivy framework alongside Buildozer to compile a standalone Android package (.apk). To ensure complete local autonomy and performance without external cloud database dependencies, the application embeds a robust SQLite architecture managing data relational persistence for user history, progress vectors, and exercise parameters.`
 };
+*/
 
 projectData['econometrics-r'] = {
     report: `This data science and computational econometrics project focuses on the implementation of advanced statistical frameworks to analyze multi-variable datasets and isolate causal relationships under strict mathematical validation constraints. Developed entirely within RStudio, the analytical pipeline executes multivariate linear and non-linear regressions, controls for omitted variable bias (OVB) through fixed effects, and addresses endogeneity challenges using two-stage least squares (2SLS) with instrumental variables (IV) estimation. The framework incorporates robust standard error estimations, joint hypothesis testing via F-statistics, and Overidentifying Restriction (J-test) validation layers. This rigorous programmatic approach translates complex socio-economic and institutional data arrays into actionable predictive models, establishing a robust computational workflow for data validation and statistical forecasting.`
@@ -1074,6 +1076,7 @@ L'architecture Infrastructure as Code orchestre des modules multi-cloud pour dé
 
 Le résultat est une passerelle VPN éphémère pensée pour réduire l'empreinte opérationnelle, limiter la surface d'attaque et fournir un flux d'accès distant reproductible, auditable et simple à activer uniquement lorsque le besoin existe.`
     },
+    /* Temporarily hidden: Musculation & Nutrition Tracker Ecosystem
     'muscu-app': {
         report: `Ce projet personnel porte sur la conception d'un écosystème de suivi musculation et nutrition combinant journal d'entraînement, suivi calorique et minuteurs de séance dans une application mobile locale. La première phase a consisté à structurer l'architecture UX/UI à travers un prototype public React/TypeScript, afin de clarifier les vues, les parcours utilisateur et les logiques d'état.
 
@@ -1081,6 +1084,7 @@ La seconde phase a transformé cette architecture en application Android native 
 
 L'approche met l'accent sur une expérience simple, robuste et durable : un outil personnel capable de fonctionner hors ligne, de conserver des données structurées et de soutenir un suivi régulier sans complexité inutile.`
     },
+    */
     'econometrics-r': {
         report: `Ce projet d'économétrie computationnelle met en place un pipeline statistique sous RStudio pour analyser des jeux de données multivariés et isoler des relations causales sous contraintes de validation rigoureuses. Le travail couvre des régressions linéaires et non linéaires, le contrôle du biais de variables omises à travers des effets fixes, ainsi que l'estimation par variables instrumentales avec moindres carrés en deux étapes.
 
